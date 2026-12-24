@@ -66,6 +66,12 @@ nav .in{display:flex;align-items:center;justify-content:space-between;gap:20px}
 #name dl div{display:grid;grid-template-columns:1.5em 1fr}
 dt{color:#a12f19}dd{margin:0}
 
+.cred{list-style:none;margin:28px 0 0;padding:0}
+.cred li{border-top:1px solid var(--line);padding:13px 0}
+.cred b{display:block}
+.cred span,.role{color:var(--soft)}
+.role{margin:10px 0 22px}
+#founder img{display:block;width:100%;height:100%;object-fit:cover;object-position:58% 50%;border-radius:16px}
 
 #message{background:var(--peach)}
 #message blockquote{margin:28px 0 0;columns:2;column-gap:clamp(28px,5vw,80px);font-size:19px}
@@ -90,7 +96,7 @@ form .btn{justify-self:start}
 
 .foot .credit{display:block;max-width:1200px;margin-top:24px;font-size:14px}
 @media(max-width:420px){.brand span{display:none}}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero .say{padding:36px max(5vw,20px)}.hero img{height:auto;aspect-ratio:4/3}.links a:not(.btn){display:none}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero .say{padding:36px max(5vw,20px)}.hero img{height:auto;aspect-ratio:4/3}#founder img{height:auto;aspect-ratio:1}.links a:not(.btn){display:none}.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.svc .wide{display:none}.svc{grid-template-columns:minmax(0,1fr)}#message blockquote{columns:1}.brand{gap:7px}.brand img{width:36px;height:36px}.brand b{font-size:27px}.brand span{font-size:13px}.links a.btn{padding:12px 16px;white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -150,18 +156,27 @@ form .btn{justify-self:start}
     <dl><div><dt>A</dt><dd>Ability</dd></div><div><dt>2</dt><dd>to</dd></div><div><dt>N</dt><dd>Nurture</dd></div></dl>
   </div>
   <div>
-    <p>Even people who share the same home can have very different personalities, strengths and needs. What works for one does not necessarily work for another.</p>
-    <p>The same is true in care. We cannot assume that because two individuals share a similar disability or circumstance, they need the same kind of support.</p>
-    <p>For us, nurturing is about creating the right environment for people to thrive, while empowering them to maintain their independence and dignity. That is what A2N represents.</p>
+    <p>“As a mother of four, one of the greatest lessons I have learned is that even though my children are raised in the same household, they all have different personalities, strengths and needs. What works for one does not necessarily work for another.</p>
+    <p>I have experienced the same thing throughout my nursing, social work and community development career. We cannot assume that because two individuals share a similar disability or circumstance, they need the same kind of support.</p>
+    <p>For me, nurturing is about creating the right environment for people to thrive, while empowering them to maintain their independence and dignity. That is what A2N represents.”</p>
+    <p><strong>Anita Nkemka, Founder</strong></p>
   </div>
 </div></section>
 
 <section class="band" id="founder"><div class="in two">
-  <h2>About our founder</h2>
+  <img src="images/anita-nkemka.jpg" width="1152" height="1154" loading="lazy" alt="Anita Nkemka, smiling, in a coral suit, seated in front of leafy green plants">
   <div>
-    <p>A2N was founded by a professional with a background in nursing, social work and community development, and hands-on experience supporting people with a wide range of needs.</p>
-    <p>That experience shapes how we work. Quality care extends beyond physical needs to emotional well-being, social inclusion, personal development and meaningful community participation.</p>
-    <p>A2N is built on the belief that every individual, regardless of age, ability, cultural background or personal circumstances, deserves to live with dignity, independence, choice and a sense of belonging.</p>
+    <h2>Meet Anita Nkemka</h2>
+    <p class="role">LPN, BSW, RSW<br>Founder &amp; Executive Director</p>
+    <p>Anita is a healthcare, social work and community development professional who brings a multidisciplinary approach to home care and disability support.</p>
+    <p>Throughout her career she has supported individuals with varying physical, developmental and complex care needs, developing a strong understanding of the importance of safety, dignity, independence and continuity of care. Contracting work within the disability service industry deepened her expertise in individualized care planning and person-centred service.</p>
+    <p>Beyond healthcare, Anita has worked in community development, outreach, employment services and nonprofit management. She has coordinated community initiatives, managed volunteer programs, delivered educational programming and advocated for underserved populations.</p>
+    <p>She founded A2N on the belief that every individual, regardless of age, ability, cultural background or personal circumstances, deserves to live with dignity, independence, choice and a sense of belonging.</p>
+    <ul class="cred">
+      <li><b>Licensed Practical Nurse</b><span>Nursing since 2017 in acute care, long-term care and home care</span></li>
+      <li><b>Registered Social Worker</b><span>Bachelor of Social Work</span></li>
+      <li><b>Master of Social Work, in progress</b><span>International and Community Development, University of Calgary</span></li>
+    </ul>
   </div>
 </div></section>
 
@@ -173,7 +188,7 @@ form .btn{justify-self:start}
     <p>I believe that independence should be encouraged, dignity should never be compromised, and every individual deserves the opportunity to participate meaningfully in their community.</p>
     <p>At A2N, our commitment is to provide the quality of support that we would want for our own loved ones. Every individual has a unique story, and we are committed to honouring that story through compassionate, respectful and personalized service.</p>
   </blockquote>
-  <footer>Founder &amp; Executive Director<span>A2N Home &amp; Community Support Services Inc.</span></footer>
+  <footer>Anita Nkemka, LPN, BSW, RSW<span>Founder &amp; Executive Director</span></footer>
 </div></section>
 
 <figure class="place"><img src="images/lethbridge-bridge.jpg" loading="lazy" alt="The High Level Bridge over the Oldman River in Lethbridge under a wide blue sky"><figcaption>Proudly serving Lethbridge and Southern Alberta</figcaption></figure>
@@ -206,7 +221,7 @@ form .btn{justify-self:start}
   <p><strong>A2N Home &amp; Community Support Services Inc.</strong><br>Empowering Independence. Supporting Lives.</p>
   <p>Lethbridge, Alberta<br>© 2026 A2N Home &amp; Community Support Services Inc.</p>
 </div>
-<p class="in credit">Bridge photo: <a href="https://commons.wikimedia.org/wiki/File:Lethbridge_Viaduct_from_Whoop_Up_Drive.jpg">“Lethbridge Viaduct from Whoop Up Drive”</a> by Pazakui, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped. Photos of people are stock images.</p></footer>
+<p class="in credit">Bridge photo: <a href="https://commons.wikimedia.org/wiki/File:Lethbridge_Viaduct_from_Whoop_Up_Drive.jpg">“Lethbridge Viaduct from Whoop Up Drive”</a> by Pazakui, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped. Other photos, except Anita’s, are stock images.</p></footer>
 
 <script>
 {
