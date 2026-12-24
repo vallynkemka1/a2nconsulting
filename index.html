@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A2N Home & Community Support Services | Lethbridge, Alberta</title>
+<meta name="description" content="Non-medical home care and disability support for seniors, individuals with disabilities and their families in Lethbridge and across Southern Alberta.">
+<meta property="og:title" content="A2N Home &amp; Community Support Services Inc.">
+<meta property="og:description" content="Empowering Independence. Supporting Lives.">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/a2n-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#17304a;--soft:#48596b;--deep:#1d3f5e;--wheat:#f6c65b;--coral:#c8432b;--peach:#ffe3c7;--line:#d9dfe5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand b{font-family:Gabarito,Figtree,system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,5.4vw,60px);font-weight:700;max-width:24ch}
+h2{font-size:clamp(30px,3.8vw,44px);font-weight:700}
+h3{font-size:23px;font-weight:600}
+p{margin:0 0 1em;max-width:66ch}p:last-child{margin-bottom:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
+.band{padding:clamp(56px,7vw,104px) max(5vw,20px)}
+.in{max-width:1200px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:#fff;padding:10px 16px;z-index:9}
+
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:10px max(5vw,20px)}
+nav .in{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;line-height:1.2;font-size:14px}
+.brand b{font-size:32px;color:var(--coral)}
+.links{display:flex;align-items:center;gap:26px}
+.links a{text-decoration:none;font-weight:500;padding:10px 0}
+.links a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn,.links a.btn{display:inline-block;background:var(--coral);color:#fff;font:600 17px/1.2 Figtree,sans-serif;padding:14px 24px;border:0;border-radius:99px;text-decoration:none;cursor:pointer}
+.btn:hover,.links a.btn:hover{background:#a93420;text-decoration:none}
+.links a.btn{padding:12px 20px}
+
+.hero{background:var(--peach);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:min(640px,calc(100vh - 68px))}
+.hero .say{align-self:center;padding:48px clamp(24px,4vw,64px) 48px max(5vw,20px,calc((100vw - 1200px)/2))}
+.hero p{font-size:clamp(18px,1.6vw,21px);max-width:46ch;margin:18px 0 26px}
+.hero h1{font-size:clamp(36px,4.5vw,60px)}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:35% 30%;display:block;position:relative}
+@media(min-width:861px){.hero{position:relative}.hero img{position:absolute;inset:0 0 0 auto;width:52.4%}}
+
+.svc img{display:block;width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;border-radius:16px;margin-bottom:24px}
+.place{margin:0;position:relative}
+.place img{display:block;width:100%;height:clamp(300px,42vw,600px);object-fit:cover;object-position:50% 78%}
+.place figcaption{position:absolute;left:0;bottom:0;background:#fff;padding:14px 24px 12px max(5vw,20px);font:600 clamp(19px,2vw,24px)/1.25 Gabarito,sans-serif;border-radius:0 16px 0 0;max-width:92%}
+
+#services .in>p{font-size:19px;margin:16px 0 0}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,80px);margin-top:40px}
+.svc div{border-top:2px solid var(--ink);padding:22px 0 34px}
+.svc p{margin-top:10px;color:var(--soft)}
+
+#approach{background:var(--deep);color:#fff}
+#approach .big{font-size:clamp(21px,2.1vw,27px);line-height:1.42;color:var(--wheat);font-weight:500}
+.vals{list-style:none;padding:28px 0 0;margin:44px 0 0;border-top:1px solid #56748f;display:flex;flex-wrap:wrap;gap:10px 40px;font:600 clamp(19px,2vw,24px) Gabarito,sans-serif}
+
+#name{background:var(--wheat)}
+#name dl{margin:24px 0 0;display:grid;gap:8px;font:600 clamp(26px,3.2vw,38px)/1.1 Gabarito,sans-serif}
+#name dl div{display:grid;grid-template-columns:1.5em 1fr}
+dt{color:#a12f19}dd{margin:0}
+
+.cred{list-style:none;margin:28px 0 0;padding:0}
+.cred li{border-top:1px solid var(--line);padding:13px 0}
+.cred b{display:block}
+.cred span,.role{color:var(--soft)}
+.role{margin:10px 0 22px}
+#founder img{display:block;width:100%;height:100%;object-fit:cover;object-position:58% 50%;border-radius:16px}
+
+#message{background:var(--peach)}
+#message blockquote{margin:28px 0 0;columns:2;column-gap:clamp(28px,5vw,80px);font-size:19px}
+#message blockquote p{break-inside:avoid}
+#message footer{margin-top:28px;font-weight:600}
+#message footer span{display:block;font-weight:400}
+
+form{display:grid;gap:18px}
+label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{font:16px/1.4 Figtree,sans-serif;color:var(--ink);background:#fff;border:1.5px solid #7b8a99;border-radius:10px;padding:12px 14px;width:100%;min-height:48px}
+form small{color:var(--soft);font-size:15px}
+form .btn{justify-self:start}
+#status:empty{display:none}
+#status{margin:0;font-weight:600}
+.reach{margin:28px 0 0;display:grid;gap:16px}
+.reach dt{color:var(--soft);font-size:15px}.reach dd{font-weight:600;font-size:19px;overflow-wrap:anywhere}
+.todo{color:var(--coral)}
+
+.foot{background:var(--ink);color:#fff;padding:44px max(5vw,20px)}
+.foot .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 48px}
+.foot p{font-size:15px;color:#d3dde6}.foot strong{color:#fff;font-size:18px}
+
+.foot .credit{display:block;max-width:1200px;margin-top:24px;font-size:14px}
+@media(max-width:420px){.brand span{display:none}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero .say{padding:36px max(5vw,20px)}.hero img{height:auto;aspect-ratio:4/3}#founder img{height:auto;aspect-ratio:1}.links a:not(.btn){display:none}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.svc .wide{display:none}.svc{grid-template-columns:minmax(0,1fr)}#message blockquote{columns:1}.brand{gap:7px}.brand img{width:36px;height:36px}.brand b{font-size:27px}.brand span{font-size:13px}.links a.btn{padding:12px 16px;white-space:nowrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main"><div class="in">
+  <a class="brand" href="#top"><img src="images/a2n-icon.svg" width="46" height="46" alt=""><b>A2N</b><span>Home &amp; Community<br>Support Services Inc.</span></a>
+  <div class="links">
+    <a href="#services">Services</a><a href="#approach">Our approach</a><a href="#founder">Our founder</a>
+    <a class="btn" href="#contact">Contact us</a>
+  </div>
+</div></nav>
+
+<main id="main">
+<header class="hero" id="top">
+  <div class="say">
+    <h1>Empowering Independence. Supporting Lives.</h1>
+    <p>Non-medical home care and disability support for seniors, individuals with disabilities and their families in Lethbridge and across Southern Alberta.</p>
+    <a class="btn" href="#contact">Talk to us about support</a>
+  </div>
+  <img src="images/hero-support.jpg" alt="A smiling woman in a wheelchair holding hands with a support worker">
+</header>
+
+<section class="band" id="services"><div class="in">
+  <h2>Support at home and in the community</h2>
+  <p>Our services are non-medical. They are shaped around the strengths, preferences and goals of each person we support.</p>
+  <div class="svc">
+    <img src="images/seniors.jpg" width="960" height="640" loading="lazy" alt="A smiling older couple at home">
+    <img class="wide" src="images/inclusion.jpg" width="960" height="640" loading="lazy" alt="A woman in a wheelchair talking with two colleagues at a table">
+    <div><h3>Home care for seniors</h3><p>Compassionate, reliable support that helps older adults live at home with safety, dignity and as much independence as possible.</p></div>
+    <div><h3>Disability support</h3><p>Person-centred support for individuals with disabilities, built on their abilities, choices and aspirations.</p></div>
+    <div><h3>Community participation</h3><p>Support for social inclusion, personal development and taking part in community life in ways that matter to the individual.</p></div>
+    <div><h3>Respite</h3><p>Time for family caregivers to rest or look after other things, while their loved one is supported.</p></div>
+    <div><h3>Meal preparation</h3><p>Help planning and preparing meals at home, guided by the person’s tastes, routines and culture.</p></div>
+    <div><h3>Companionship</h3><p>Friendly company, conversation and shared activities that support emotional well-being and connection.</p></div>
+    <div><h3>Transportation</h3><p>Help getting to appointments, errands, social visits and community activities.</p></div>
+    <div><h3>Individualized support planning</h3><p>We listen first, then plan support together with the individual and their family, and adapt it as needs change.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="approach"><div class="in">
+  <div class="two">
+    <h2>Every individual is unique. Their care should be too.</h2>
+    <div>
+      <p class="big">We see the person beyond the disability, the individual beyond the diagnosis, and the possibilities beyond the challenges.</p>
+      <p>Every person brings unique strengths, experiences, preferences, abilities and aspirations. Rather than expecting individuals to adapt to our services, we strive to adapt our services to the individuals we support.</p>
+      <p>Through compassionate, culturally responsive and person-centred care, we create opportunities for independence, empowerment, dignity and meaningful community participation.</p>
+    </div>
+  </div>
+  <ul class="vals" aria-label="Our guiding principles"><li>Compassion</li><li>Integrity</li><li>Professionalism</li><li>Accountability</li><li>Respect for human dignity</li></ul>
+</div></section>
+
+<section class="band" id="name"><div class="in two">
+  <div>
+    <h2>What’s in our name</h2>
+    <dl><div><dt>A</dt><dd>Ability</dd></div><div><dt>2</dt><dd>to</dd></div><div><dt>N</dt><dd>Nurture</dd></div></dl>
+  </div>
+  <div>
+    <p>“As a mother of four, one of the greatest lessons I have learned is that even though my children are raised in the same household, they all have different personalities, strengths and needs. What works for one does not necessarily work for another.</p>
+    <p>I have experienced the same thing throughout my nursing, social work and community development career. We cannot assume that because two individuals share a similar disability or circumstance, they need the same kind of support.</p>
+    <p>For me, nurturing is about creating the right environment for people to thrive, while empowering them to maintain their independence and dignity. That is what A2N represents.”</p>
+    <p><strong>Anita Nkemka, Founder</strong></p>
+  </div>
+</div></section>
+
+<section class="band" id="founder"><div class="in two">
+  <img src="images/anita-nkemka.jpg" width="1152" height="1154" loading="lazy" alt="Anita Nkemka, smiling, in a coral suit, seated in front of leafy green plants">
+  <div>
+    <h2>Meet Anita Nkemka</h2>
+    <p class="role">LPN, BSW, RSW<br>Founder &amp; Executive Director</p>
+    <p>Anita is a healthcare, social work and community development professional who brings a multidisciplinary approach to home care and disability support.</p>
+    <p>Throughout her career she has supported individuals with varying physical, developmental and complex care needs, developing a strong understanding of the importance of safety, dignity, independence and continuity of care. Contracting work within the disability service industry deepened her expertise in individualized care planning and person-centred service.</p>
+    <p>Beyond healthcare, Anita has worked in community development, outreach, employment services and nonprofit management. She has coordinated community initiatives, managed volunteer programs, delivered educational programming and advocated for underserved populations.</p>
+    <p>She founded A2N on the belief that every individual, regardless of age, ability, cultural background or personal circumstances, deserves to live with dignity, independence, choice and a sense of belonging.</p>
+    <ul class="cred">
+      <li><b>Licensed Practical Nurse</b><span>Nursing since 2017 in acute care, long-term care and home care</span></li>
+      <li><b>Registered Social Worker</b><span>Bachelor of Social Work</span></li>
+      <li><b>Master of Social Work, in progress</b><span>International and Community Development, University of Calgary</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="message"><div class="in">
+  <h2>A message from our founder</h2>
+  <blockquote>
+    <p>Throughout my career in nursing, social work and community development, I have witnessed firsthand the difference that compassionate, reliable and personalized support can make in the lives of individuals and their families.</p>
+    <p>I established A2N with a vision to create an organization where care goes beyond meeting everyday needs, where individuals feel heard, respected, valued and empowered to live life on their own terms.</p>
+    <p>I believe that independence should be encouraged, dignity should never be compromised, and every individual deserves the opportunity to participate meaningfully in their community.</p>
+    <p>At A2N, our commitment is to provide the quality of support that we would want for our own loved ones. Every individual has a unique story, and we are committed to honouring that story through compassionate, respectful and personalized service.</p>
+  </blockquote>
+  <footer>Anita Nkemka, LPN, BSW, RSW<span>Founder &amp; Executive Director</span></footer>
+</div></section>
+
+<figure class="place"><img src="images/lethbridge-bridge.jpg" loading="lazy" alt="The High Level Bridge over the Oldman River in Lethbridge under a wide blue sky"><figcaption>Proudly serving Lethbridge and Southern Alberta</figcaption></figure>
+
+<section class="band" id="contact"><div class="in two">
+  <div>
+    <h2>Let’s talk about the support you need</h2>
+    <p style="margin-top:16px">Whether you are looking for yourself, a family member or someone you work with, tell us a little and we will get back to you.</p>
+    <dl class="reach">
+      <div><dt>Phone</dt><dd id="phone"><a href="tel:4037952749">403-795-2749</a></dd></div>
+      <div><dt>Email</dt><dd id="email"><a href="mailto:a2noperationalservices@gmail.com">a2noperationalservices@gmail.com</a></dd></div>
+      <div><dt>Service area</dt><dd>Lethbridge and Southern Alberta</dd></div>
+    </dl>
+  </div>
+  <form id="enquiry">
+    <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-reply">Phone or email<input id="f-reply" name="reply" required></label>
+    <label for="f-who">Who is the support for?
+      <select id="f-who" name="who"><option>Myself</option><option>A family member</option><option>A client or patient</option><option>Someone else</option></select></label>
+    <label for="f-msg">How can we help?<textarea id="f-msg" name="msg" rows="5" required></textarea></label>
+    <small>Please leave out health card numbers and detailed medical information. We can discuss those privately.</small>
+    <button class="btn">Write email</button>
+    <p id="status" role="status"></p>
+  </form>
+</div></section>
+</main>
+
+<footer class="foot"><div class="in">
+  <img src="images/a2n-logo-white.svg" width="237" height="90" alt="">
+  <p><strong>A2N Home &amp; Community Support Services Inc.</strong><br>Empowering Independence. Supporting Lives.</p>
+  <p>Lethbridge, Alberta<br>© 2026 A2N Home &amp; Community Support Services Inc.</p>
+</div>
+<p class="in credit">Bridge photo: <a href="https://commons.wikimedia.org/wiki/File:Lethbridge_Viaduct_from_Whoop_Up_Drive.jpg">“Lethbridge Viaduct from Whoop Up Drive”</a> by Pazakui, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped. Other photos, except Anita’s, are stock images.</p></footer>
+
+<script>
+{
+  // ===== Fill in your business contact details here =====
+  const PHONE = '403-795-2749';   // for example: '403-555-0100'
+  const EMAIL = 'a2noperationalservices@gmail.com';   // for example: 'info@yourdomain.ca'
+  // ======================================================
+
+  const $ = id => document.getElementById(id);
+  const show = (id, text, href) => {
+    if (!text) return;
+    const a = document.createElement('a');
+    a.href = href; a.textContent = text;
+    $(id).replaceChildren(a); $(id).classList.remove('todo');
+  };
+  show('phone', PHONE, 'tel:' + PHONE.replace(/[^\d+]/g, ''));
+  show('email', EMAIL, 'mailto:' + EMAIL);
+
+  // Opens the visitor's own email app with the message filled in.
+  $('enquiry').addEventListener('submit', e => {
+    e.preventDefault();
+    if (!EMAIL) { $('status').textContent = 'This form is not connected yet, so nothing was sent.'; return; }
+    const body = `Name: ${$('f-name').value}\nPhone or email: ${$('f-reply').value}\nSupport is for: ${$('f-who').value}\n\n${$('f-msg').value}`;
+    location.href = `mailto:${EMAIL}?subject=${encodeURIComponent('Support enquiry')}&body=${encodeURIComponent(body)}`;
+    $('status').textContent = `Your email app should open with your message ready to send. If it doesn't, write to ${EMAIL}.`;
+  });
+}
+</script>
+</body>
+</html>
